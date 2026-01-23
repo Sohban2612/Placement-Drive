@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ScopeQuest</title>
+
+  <!-- Basic styling -->
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    button { margin: 5px; }
+    .box { border: 1px solid #ccc; padding: 10px; margin-bottom: 20px; }
+    #output { background: #f5f5f5; padding: 10px; }
+  </style>
+</head>
+
+<body>
+
+<h1>ScopeQuest — Hoisting & Closures</h1>
+
+<!-- ================= PART 1 ================= -->
+<div class="box">
+  <h3>Part 1: Hoisting Test</h3>
+  <button onclick="runHoistingTest()">Test Hoisting</button>
+  <div id="output"></div>
+</div>
+
+<!-- ================= PART 2 ================= -->
+<div class="box">
+  <h3>Part 2: Buggy Buttons (var)</h3>
+  <div id="buggy"></div>
+
+  <h3>Fixed Buttons (Closure)</h3>
+  <div id="fixed"></div>
+</div>
+
+<!-- ================= PART 3 ================= -->
+<div class="box">
+  <h3>Part 3: Private Counter</h3>
+  <button id="dec">-</button>
+  <span id="count">0</span>
+  <button id="inc">+</button>
+</div>
+
+<!-- ================= EXTRA ================= -->
+<div class="box">
+  <h3>Block Scope Visualizer</h3>
+  <button onclick="blockTest()">Test Block Scope</button>
+</div>
+
+<div class="box">
+  <h3>Execution Timer</h3>
+  <button onclick="showTime()">Show Time Since Load</button>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
